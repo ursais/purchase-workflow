@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: purchase-workflow (8.0)\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-08-19 07:43+0000\n"
-"PO-Revision-Date: 2016-03-08 10:17+0000\n"
-"Last-Translator: <>\n"
-"Language-Team: Polish (http://www.transifex.com/oca/OCA-purchase-"
-"workflow-8-0/language/pl/)\n"
+"PO-Revision-Date: 2026-11-11 14:46+0000\n"
+"Last-Translator: leszekszczepkowski <leszekszczepkowski@gmail.com>\n"
+"Language-Team: Polish (http://www.transifex.com/oca/OCA-purchase-workflow-8-"
+"0/language/pl/)\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -19,6 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && "
 "(n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && "
 "n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
+"X-Generator: Weblate 5.15.2\n"
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__active
@@ -36,6 +37,11 @@ msgid "Click to set a new type for purchase order."
 msgstr ""
 
 #. module: purchase_order_type
+#: model:ir.model,name:purchase_order_type.model_res_company
+msgid "Companies"
+msgstr "Firmy"
+
+#. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__company_id
 #: model_terms:ir.ui.view,arch_db:purchase_order_type.view_purchase_order_type_search
 msgid "Company"
@@ -44,17 +50,22 @@ msgstr ""
 #. module: purchase_order_type
 #: model:ir.model,name:purchase_order_type.model_res_partner
 msgid "Contact"
-msgstr ""
+msgstr "Kontakt"
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__create_uid
 msgid "Created by"
-msgstr "Utworzone przez"
+msgstr "Utworzył(a)"
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__create_date
 msgid "Created on"
-msgstr "Utworzono"
+msgstr "Data utworzenia"
+
+#. module: purchase_order_type
+#: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__is_default
+msgid "Default"
+msgstr ""
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__description
@@ -62,9 +73,13 @@ msgid "Description"
 msgstr ""
 
 #. module: purchase_order_type
+#: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order__display_name
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__display_name
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_company__display_name
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_partner__display_name
 msgid "Display Name"
-msgstr "Wyświetlana nazwa "
+msgstr "Nazwa wyświetlana"
 
 #. module: purchase_order_type
 #. odoo-python
@@ -79,14 +94,22 @@ msgid "Entry Sequence"
 msgstr ""
 
 #. module: purchase_order_type
-#: model_terms:ir.ui.view,arch_db:purchase_order_type.view_purchase_order_type_search
-msgid "Group By"
-msgstr ""
-
-#. module: purchase_order_type
+#: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order__id
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__id
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_company__id
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_config_settings__id
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_partner__id
 msgid "ID"
 msgstr "ID"
+
+#. module: purchase_order_type
+#: model:ir.model.fields,help:purchase_order_type.field_purchase_order__order_type_required
+#: model:ir.model.fields,help:purchase_order_type.field_res_company__purchase_order_type_required
+#: model:ir.model.fields,help:purchase_order_type.field_res_config_settings__purchase_order_type_required
+msgid ""
+"If enabled, a purchase order can only be saved in the form once it has an "
+"order type."
+msgstr ""
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__incoterm_id
@@ -97,17 +120,23 @@ msgstr ""
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__write_uid
 msgid "Last Updated by"
-msgstr "Ostatnio modyfikowane przez"
+msgstr "Ostatnio aktualizowane przez"
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__write_date
 msgid "Last Updated on"
-msgstr "Ostatnia zmiana"
+msgstr "Data ostatniej aktualizacji"
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order_type__name
 msgid "Name"
 msgstr "Nazwa"
+
+#. module: purchase_order_type
+#. odoo-python
+#: code:addons/purchase_order_type/models/purchase_order_type.py:0
+msgid "Only one default order type is allowed per company."
+msgstr ""
 
 #. module: purchase_order_type
 #: model_terms:ir.ui.view,arch_db:purchase_order_type.view_purchase_order_type_search
@@ -120,9 +149,14 @@ msgid "Payment Terms"
 msgstr ""
 
 #. module: purchase_order_type
+#: model:ir.model,name:purchase_order_type.model_res_config_settings
+msgid "Procurement purchase grouping settings"
+msgstr ""
+
+#. module: purchase_order_type
 #: model:ir.model,name:purchase_order_type.model_purchase_order
 msgid "Purchase Order"
-msgstr ""
+msgstr "Zamówienie zakupu"
 
 #. module: purchase_order_type
 #: model:ir.model.fields,field_description:purchase_order_type.field_res_partner__purchase_type
@@ -136,6 +170,18 @@ msgstr ""
 #: model:ir.ui.menu,name:purchase_order_type.menu_purchase_order_type
 #: model_terms:ir.ui.view,arch_db:purchase_order_type.view_purchase_order_type_search
 msgid "Purchase Order Types"
+msgstr ""
+
+#. module: purchase_order_type
+#: model_terms:ir.ui.view,arch_db:purchase_order_type.res_config_settings_view_form_purchase
+msgid "Purchase orders can only be saved once they have an order type"
+msgstr ""
+
+#. module: purchase_order_type
+#: model:ir.model.fields,field_description:purchase_order_type.field_purchase_order__order_type_required
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_company__purchase_order_type_required
+#: model:ir.model.fields,field_description:purchase_order_type.field_res_config_settings__purchase_order_type_required
+msgid "Require Purchase Order Type"
 msgstr ""
 
 #. module: purchase_order_type
@@ -154,6 +200,14 @@ msgstr "Typ"
 #. module: purchase_order_type
 #: model:ir.model,name:purchase_order_type.model_purchase_order_type
 msgid "Type of purchase order"
+msgstr ""
+
+#. module: purchase_order_type
+#: model:ir.model.fields,help:purchase_order_type.field_purchase_order_type__is_default
+msgid ""
+"Used as the fallback order type for a purchase order whose vendor does not "
+"provide one, and to correct a purchase order whose type no longer suits its "
+"company after the company changes."
 msgstr ""
 
 #~ msgid "Last Modified on"
