@@ -48,7 +48,7 @@ class TestPurchaseDeposit(TransactionCase):
                         0,
                         {
                             "product_id": p1.id,
-                            "product_uom_id": p1.uom_id.id,
+                            "uom_id": p1.uom_id.id,
                             "name": p1.name,
                             "price_unit": 100.0,
                             "date_planned": fields.Datetime.now(),
